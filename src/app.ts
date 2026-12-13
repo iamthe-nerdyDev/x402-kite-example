@@ -1,6 +1,5 @@
 import { accepts, x402ResourceServer } from "@kite-01/x402";
 import { declareDiscoveryExtension } from "@x402/extensions/bazaar";
-import { urlToMarkdownQuerySchema } from "./schemas";
 import { paymentMiddleware } from "@x402/hono";
 import { createPaywall } from "@kite-01/paywall";
 import { urlToMarkdown } from "./routes/url-to-markdown";
@@ -8,7 +7,13 @@ import { zValidator } from "@hono/zod-validator";
 import { HttpError } from "./lib/http";
 import { ZodError } from "zod";
 import { Hono } from "hono";
+import { z } from "zod";
 import config from "./config";
+
+// schemas
+const urlToMarkdownQuerySchema = z.object({
+  url: z.url("Must be a valid URL"),
+});
 
 export const app = new Hono();
 
