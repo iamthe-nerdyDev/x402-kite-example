@@ -11,9 +11,7 @@
   "devDependencies": {
     "@types/bun": "latest",
     "@types/node": "^26.6.12",
-    "dotenv": "^18.0.10"
-  },
-  "peerDependencies": {
+    "dotenv": "^18.0.10",
     "typescript": "^7.0.2"
   },
   "dependencies": {
