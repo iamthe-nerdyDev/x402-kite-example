@@ -15,7 +15,7 @@ const urlToMarkdownQuerySchema = z.object({
   url: z.url("Must be a valid URL"),
 });
 
-export const app = new Hono();
+const app = new Hono();
 
 app.get("/", (ctx) => ctx.body("WAGMI!"));
 app.onError((err, ctx) => {
@@ -121,3 +121,5 @@ app.use(
 
 // implementation
 app.get("/url-to-markdown", urlToMarkdown);
+
+export default app;

@@ -1,6 +1,6 @@
 import { serve } from "@hono/node-server";
-import { app } from "./app.js";
 import config from "./config.js";
+import app from "./app.js";
 
 const server = serve(
   {
@@ -14,6 +14,5 @@ for (const sig of ["SIGTERM", "SIGINT"] as const) {
   process.on(sig, () => {
     console.log(`${sig} received, shutting down`);
     server.close(() => process.exit(0));
-    process.exit(1);
   });
 }
