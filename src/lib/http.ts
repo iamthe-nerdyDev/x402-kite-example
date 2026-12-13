@@ -1,7 +1,7 @@
-import { BlockedHostError, isPrivateAddress, userUrlAgent } from "./ssrf";
+import { BlockedHostError, isPrivateAddress, userUrlAgent } from "./ssrf.js";
 import { type ContentfulStatusCode } from "hono/utils/http-status";
 import { fetch } from "undici";
-import config from "../config";
+import config from "../config.js";
 import net from "node:net";
 
 export class HttpError extends Error {

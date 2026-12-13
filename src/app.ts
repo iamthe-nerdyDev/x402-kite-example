@@ -2,13 +2,13 @@ import { accepts, x402ResourceServer } from "@kite-01/x402";
 import { declareDiscoveryExtension } from "@x402/extensions/bazaar";
 import { paymentMiddleware } from "@x402/hono";
 import { createPaywall } from "@kite-01/paywall";
-import { urlToMarkdown } from "./routes/url-to-markdown";
+import { urlToMarkdown } from "./routes/url-to-markdown.js";
 import { zValidator } from "@hono/zod-validator";
-import { HttpError } from "./lib/http";
+import { HttpError } from "./lib/http.js";
 import { ZodError } from "zod";
 import { Hono } from "hono";
 import { z } from "zod";
-import config from "./config";
+import config from "./config.js";
 
 // schemas
 const urlToMarkdownQuerySchema = z.object({

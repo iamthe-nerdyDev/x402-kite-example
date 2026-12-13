@@ -1,5 +1,5 @@
 import { NodeHtmlMarkdown } from "node-html-markdown";
-import { Http, HttpError } from "../lib/http";
+import { Http, HttpError } from "../lib/http.js";
 import { type Context } from "hono";
 import * as cheerio from "cheerio";
 

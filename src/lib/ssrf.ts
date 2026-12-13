@@ -1,5 +1,5 @@
 import { Agent } from "undici";
-import config from "../config";
+import config from "../config.js";
 import dns from "node:dns";
 import net from "node:net";
 
