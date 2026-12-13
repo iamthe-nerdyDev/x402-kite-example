@@ -1,6 +1,5 @@
 import { NodeHtmlMarkdown } from "node-html-markdown";
 import { Http, HttpError } from "../lib/http";
-import { type Encoding } from "bun";
 import { type Context } from "hono";
 import * as cheerio from "cheerio";
 
@@ -45,7 +44,7 @@ function decode(bytes: Uint8Array, contentType: string) {
   const label = /charset=["']?([^;"'\s]+)/i.exec(contentType)?.[1] ?? "utf-8";
 
   try {
-    return new TextDecoder(label as unknown as Encoding).decode(bytes);
+    return new TextDecoder(label).decode(bytes);
   } catch {
     return new TextDecoder("utf-8").decode(bytes);
   }
