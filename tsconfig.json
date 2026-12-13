@@ -1,31 +1,17 @@
 {
   "compilerOptions": {
-    // Environment setup & latest features
-    "lib": ["ESNext"],
     "target": "ESNext",
+    "lib": ["ESNext", "DOM"],
     "module": "Preserve",
-    "moduleDetection": "force",
-    "jsx": "react-jsx",
-    "allowJs": true,
-    "types": ["node"],
-
-    // Bundler mode
     "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types"],
     "allowImportingTsExtensions": true,
-    "allowSyntheticDefaultImports": true,
-    "verbatimModuleSyntax": true,
-    "noEmit": true,
-
-    // Best practices
+    "rewriteRelativeImportExtensions": true,
     "strict": true,
-    "skipLibCheck": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedIndexedAccess": true,
-    "noImplicitOverride": true,
-
-    // Some stricter flags (disabled by default)
-    "noUnusedLocals": false,
-    "noUnusedParameters": false,
-    "noPropertyAccessFromIndexSignature": false
-  }
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "include": ["*.ts"]
 }
