@@ -17,8 +17,8 @@
   "dependencies": {
     "@hono/node-server": "2.1.11",
     "@hono/zod-validator": "0.9.1",
-    "@kite-01/paywall": "2.0.0",
-    "@kite-01/x402": "2.0.0",
+    "@kite-01/paywall": "2.0.1",
+    "@kite-01/x402": "2.0.1",
     "@x402/extensions": "2.34.0",
     "@x402/hono": "2.32.0",
     "cheerio": "1.2.0",
